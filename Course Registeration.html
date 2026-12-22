@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Course Registration</title>
+</head>
+
+<body style="background-color: lightyellow;">
+
+<h2>Student Course Registration Form</h2>
+
+<form action="#" method="post">
+
+    Student Name:
+    <input type="text" name="name"
+           placeholder="Enter your name"
+           required minlength="3">
+    <br><br>
+
+    Email:
+    <input type="email" name="email"
+           placeholder="Enter your email"
+           required>
+    <br><br>
+
+    Password:
+    <input type="password" name="password"
+           placeholder="Enter password"
+           required minlength="6">
+    <br><br>
+
+    Mobile Number:
+    <input type="tel" name="mobile"
+           placeholder="Enter 10 digit number"
+           pattern="[0-9]{10}" required>
+    <br><br>
+
+    Age:
+    <input type="number" name="age"
+           min="17" max="30" required>
+    <br><br>
+
+    Date of Birth:
+    <input type="date" name="dob" required>
+    <br><br>
+
+    Gender:
+    <input type="radio" name="gender"
+           value="Male" required> Male
+
+    <input type="radio" name="gender"
+           value="Female"> Female
+    <br><br>
+
+    Select Course:
+    <select name="course" required>
+        <option value="">Select Course</option>
+        <option value="Java">Java Programming</option>
+        <option value="Python">Python Programming</option>
+        <option value="Web">Web Development</option>
+        <option value="React">React JS</option>
+    </select>
+    <br><br>
+
+    Skills:
+    <input type="checkbox" name="skills"
+           value="HTML"> HTML
+
+    <input type="checkbox" name="skills"
+           value="CSS"> CSS
+
+    <input type="checkbox" name="skills"
+           value="JavaScript"> JavaScript
+    <br><br>
+
+    Address:
+    <textarea name="address" rows="4" cols="30"
+              placeholder="Enter your address"
+              required minlength="10"></textarea>
+    <br><br>
+
+    <input type="submit" value="Register">
+    <input type="reset" value="Clear">
+
+</form>
+
+</body>
+</html>
